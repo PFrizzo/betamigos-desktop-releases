@@ -1,5 +1,11 @@
 # BetAmigos Desktop — releases
 
+**Download: https://betamigos.io/download**
+
+Install BetAmigos from our website, not from this repository. / Instale o BetAmigos pelo nosso site, não por este repositório.
+
+Só a versão mais nova fica publicada aqui; as anteriores saem do ar a cada release.
+
 Binários do cliente desktop **BetAmigos Terminal**. Este repositório contém **apenas artefatos**; o
 código-fonte é privado.
 
